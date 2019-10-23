@@ -1,0 +1,1 @@
+### User.create(email:" ",fullname:" ",password:" ",confirmed_at: Date.today)
